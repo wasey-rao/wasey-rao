@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi there, I'm Wasey Rao 👋  
 
-<!--
-**wasey-rao/wasey-rao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Software Developer | Mobile App Developer | Problem Solver**  
+💻 Passionate about **mobile app development**, programming, database management, and building efficient applications.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 GitHub Overview  
+
+| Stats | Streak |
+|-------|--------|
+| ![Wasey's GitHub stats](https://github-readme-stats.vercel.app/api?username=wasey-rao&show_icons=true&theme=radical) | ![GitHub Streak](https://streak-stats.demolab.com?user=wasey-rao&theme=radical)|
+
+## 🏆 Trophies
+![GitHub Profile Trophies](https://github-profile-trophy.vercel.app/?username=wasey-rao&theme=onedark)
+
+---
+
+## 🛠️ Technologies & Tools  
+
+### 🔹 Programming Languages
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)  
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
+
+---
+
+### 🔹 Databases
+![MSDBMS](https://img.shields.io/badge/MSDBMS-0078D4?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)  
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)  
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)  
+![RoomDB](https://img.shields.io/badge/RoomDB-FF6F00?style=for-the-badge&logo=android&logoColor=white)  
+
+---
+
+## 📊 Contribution Graph  
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=wasey-rao&theme=github" />
+</div>
+
+---
+
+<div align="center">
+
+💡 *Always learning and exploring new technologies to solve real-world problems!*  
+
+![Visitor Count](https://komarev.com/ghpvc/?username=wasey-rao&color=blue)
+
+</div>
